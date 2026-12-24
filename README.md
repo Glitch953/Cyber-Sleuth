@@ -18,6 +18,11 @@ Use the terminal, or download `CyberSleuth.exe` from the Releases page.
 python main.py
 ```
 
+## AI usage
+
+I only use the ai in the code for make a good shap good 
+yo make a good spaces and cominets (#).
+
 ## License
 
 MIT License - see the LICENSE.md file for details
